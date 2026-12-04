@@ -1,7 +1,5 @@
 # Hi, I'm Felipe Barreto Betancourt 👋
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeBarretoB&layout=compact&langs_count=8&hide=html,css&theme=github_dark)
-
 **M.Sc. Student in Embedded Systems at Chalmers University of Technology** | **Software Systems Engineer**  
 📍 Gothenburg, Sweden
 
